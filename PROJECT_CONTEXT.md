@@ -377,6 +377,18 @@ Despliegue verificado en el clúster con tag inmutable `20261101-754d95d` corres
 
 Estas imágenes fueron desplegadas en el clúster con `kubectl set image`, y los manifiestos de Kubernetes del repositorio (`deployment.yaml` de cada servicio) ya declaran oficialmente estos mismos tags.
 
+### Evidencia de despliegue (2026-11-29 — ALL-186)
+
+Antes de esta ronda, el tag realmente vigente en el clúster `student-aalarcon` para `iam`, `catalog` y `frontend` ya era `20261103-b3dc9ad` (commit `b3dc9ad51c97bccc5bdb8aba8fc44d0449ff7bad`), no `20261101-754d95d`. Tras verificar commits posteriores en `origin/develop` con cambios de núcleo hasta `cb19d14694a9f3525f128a681ca387def1679013`, se construyó, publicó y desplegó el tag inmutable `20261129-cb19d14` (ver runbook en `docs/mvp-deploy/ALL-186-runbook.md`):
+
+| Microservicio | Imagen | Digest |
+|---------------|--------|--------|
+| Frontend | `am4roo/allin1-frontend-next:20261129-cb19d14` | `sha256:fe73c2f1f0bd3a1c3223ea44a2fdd28e191597d963d8e97334b8fdd39662d147` |
+| IAM | `am4roo/allin1-iam-go:20261129-cb19d14` | `sha256:cf1787f7ccfdcf70ca6f82609a10f7234fa67eb115bd99e60048eb4ca332aa91` |
+| Catalog | `am4roo/allin1-catalog-go:20261129-cb19d14` | `sha256:765041dedf1df6345d075b39b435c9f063b41a2077d60eac73a9d74103158fd0` |
+
+`orders`, `chat` y `media` permanecen sin desplegar en el clúster por bloqueo de infraestructura dependiente de `ALL-151` (ausencia de `orders-db-config`, `orders-db-secret`, `postgres-orders` y equivalentes).
+
 ### Manifiestos de Orders (`backend-go/k8s/orders/`)
 
 | Archivo | Recurso | Descripción |
