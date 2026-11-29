@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+<defs>
+  <style>
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0F172A; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #64748B; }
+    .actor-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+    .actor-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1E40AF; text-anchor: middle; }
+    .uc-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0F172A; text-anchor: middle; }
+    .stereo { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; text-anchor: middle; }
+    .legend { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #475569; }
+  </style>
+  <marker id="open-arrow" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+    <path d="M 1.5 1.5 L 10.5 6 L 1.5 10.5" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <marker id="gen-arrow" viewBox="0 0 14 14" refX="12.5" refY="7" markerWidth="12" markerHeight="12" orient="auto">
+    <path d="M 1.5 1.5 L 12.5 7 L 1.5 12.5 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1800" height="1120" fill="#FFFFFF"/>
+<rect x="255" y="165" width="1295" height="895" rx="12" fill="#FCFDFF" stroke="#1E293B" stroke-width="2"/>
+<text x="275" y="193" class="title">Sistema Marketplace Allin1</text>
+<text x="1532" y="191" class="subtitle" text-anchor="end">UML 2.5 · Estado actual Sprint Final (Allin1)</text>
+<path d="M 112.0 790.0 L 26.0 790.0 L 26.0 68.0 L 856.0 68.0" fill="none" stroke="#0F172A" stroke-width="1.6" marker-end="url(#gen-arrow)"/>
+<path d="M 1675.0 668.0 L 1675.0 645.0 L 1675.0 68.0 L 944.0 68.0" fill="none" stroke="#0F172A" stroke-width="1.6" marker-end="url(#gen-arrow)"/>
+<line x1="900.0" y1="124.0" x2="462.8" y2="225.7" stroke="#334155" stroke-width="1.45"/>
+<line x1="900.0" y1="124.0" x2="688.8" y2="216.9" stroke="#334155" stroke-width="1.45"/>
+<line x1="900.0" y1="124.0" x2="868.3" y2="209.3" stroke="#334155" stroke-width="1.45"/>
+<line x1="900.0" y1="124.0" x2="1018.1" y2="213.3" stroke="#334155" stroke-width="1.45"/>
+<line x1="900.0" y1="124.0" x2="1185.7" y2="224.2" stroke="#334155" stroke-width="1.45"/>
+<line x1="900.0" y1="124.0" x2="1357.0" y2="229.3" stroke="#334155" stroke-width="1.45"/>
+<line x1="166.0" y1="535.0" x2="282.0" y2="535.0" stroke="#334155" stroke-width="1.45"/>
+<line x1="166.0" y1="782.0" x2="321.6" y2="711.5" stroke="#334155" stroke-width="1.45"/>
+<line x1="166.0" y1="798.0" x2="296.2" y2="820.5" stroke="#334155" stroke-width="1.45"/>
+<line x1="1647.0" y1="700.0" x2="1464.4" y2="615.0" stroke="#334155" stroke-width="1.45"/>
+<line x1="1647.0" y1="720.0" x2="1458.7" y2="807.7" stroke="#334155" stroke-width="1.45"/>
+<line x1="380.0" y1="348.0" x2="380.0" y2="281.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="383.0" y="304.5" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="422.0" y="316.0" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="625.0" y1="345.0" x2="625.0" y2="281.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="628.0" y="303.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="667.0" y="314.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="1264.9" y1="275.9" x2="1312.4" y2="349.8" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1210.2" y="306.9" width="84.8" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1252.6" y="318.4" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="1405.1" y1="275.9" x2="1357.6" y2="349.8" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1377.0" y="306.9" width="84.8" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1419.4" y="318.4" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="592.4" y1="470.5" x2="436.6" y2="404.1" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="495.5" y="413.3" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="534.5" y="424.8" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="569.8" y1="506.9" x2="470.9" y2="521.5" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="485.9" y="490.2" width="84.8" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="528.3" y="501.7" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="577.8" y1="604.6" x2="450.8" y2="559.9" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="481.9" y="558.2" width="84.8" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="524.3" y="569.7" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="561.7" y1="648.0" x2="463.9" y2="667.9" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="479.8" y="664.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="518.8" y="675.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="380.0" y1="953.0" x2="380.0" y2="870.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="383.0" y="901.5" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="422.0" y="913.0" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="592.7" y1="955.4" x2="431.3" y2="864.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="509.0" y="887.7" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="548.0" y="899.2" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="803.0" y1="835.0" x2="472.0" y2="835.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="598.5" y="811.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="637.5" y="822.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="987.0" y1="835.0" x2="1306.0" y2="835.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1107.5" y="811.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1146.5" y="822.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="1194.0" y1="585.0" x2="1290.0" y2="585.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1203.0" y="559.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1242.0" y="570.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<path d="M 1339.2 554.2 L 1335.0 552.0 L 1060.0 455.0 L 1060.0 281.0" fill="none" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="971.6" y="403.0" width="84.8" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1014.0" y="414.5" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="1144.6" y1="956.6" x2="1342.1" y2="862.6" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1166.4" y="887.6" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1205.4" y="899.1" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="1316.0" y1="985.0" x2="1187.0" y2="985.0" stroke="#334155" stroke-width="1.45" stroke-dasharray="6 4" marker-end="url(#open-arrow)"/>
+<rect x="1212.5" y="959.0" width="78.0" height="15" rx="3" fill="#FCFDFF" fill-opacity="0.92"/>
+<text x="1251.5" y="970.5" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<ellipse cx="380" cy="245" rx="98" ry="36" fill="#F8FAFC" stroke="#334155" stroke-width="1.7"/>
+<text x="380" y="241.5" class="uc-text">Ver Perfil</text>
+<text x="380" y="257.5" class="uc-text">(Propio y Público)</text>
+<ellipse cx="625" cy="245" rx="102" ry="36" fill="#F0FDF4" stroke="#166534" stroke-width="1.7"/>
+<text x="625" y="241.5" class="uc-text">Explorar y Filtrar</text>
+<text x="625" y="257.5" class="uc-text">Publicaciones</text>
+<ellipse cx="855" cy="245" rx="98" ry="36" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="855" y="241.5" class="uc-text">Ver Notificaciones</text>
+<text x="855" y="257.5" class="uc-text">y Pendientes</text>
+<ellipse cx="1060" cy="245" rx="88" ry="36" fill="#FEFCE8" stroke="#854D0E" stroke-width="1.7"/>
+<text x="1060" y="241.5" class="uc-text">Utilizar Chat /</text>
+<text x="1060" y="257.5" class="uc-text">Mensajería</text>
+<ellipse cx="1245" cy="245" rx="78" ry="32" fill="#F8FAFC" stroke="#334155" stroke-width="1.7"/>
+<text x="1245" y="249.5" class="uc-text">Iniciar Sesión</text>
+<ellipse cx="1425" cy="245" rx="78" ry="32" fill="#F8FAFC" stroke="#334155" stroke-width="1.7"/>
+<text x="1425" y="249.5" class="uc-text">Registrarse</text>
+<ellipse cx="380" cy="380" rx="86" ry="32" fill="#F8FAFC" stroke="#334155" stroke-width="1.7"/>
+<text x="380" y="384.5" class="uc-text">Editar Perfil</text>
+<ellipse cx="625" cy="380" rx="96" ry="35" fill="#F0FDF4" stroke="#166534" stroke-width="1.7"/>
+<text x="625" y="376.5" class="uc-text">Ver Detalle de</text>
+<text x="625" y="392.5" class="uc-text">Publicación</text>
+<ellipse cx="1335" cy="385" rx="105" ry="36" fill="#F8FAFC" stroke="#334155" stroke-width="1.7"/>
+<text x="1335" y="381.5" class="uc-text">Validar Credenciales</text>
+<text x="1335" y="397.5" class="uc-text">(JWT)</text>
+<ellipse cx="650" cy="495" rx="86" ry="33" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
+<text x="650" y="491.5" class="uc-text">Subir Foto</text>
+<text x="650" y="507.5" class="uc-text">de Perfil</text>
+<ellipse cx="380" cy="535" rx="98" ry="36" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
+<text x="380" y="531.5" class="uc-text">Procesar Archivo</text>
+<text x="380" y="547.5" class="uc-text">Multimedia</text>
+<ellipse cx="650" cy="630" rx="102" ry="36" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
+<text x="650" y="626.5" class="uc-text">Subir Imágenes de</text>
+<text x="650" y="642.5" class="uc-text">Portada (hasta 5)</text>
+<ellipse cx="380" cy="685" rx="98" ry="33" fill="#F0FDF4" stroke="#166534" stroke-width="1.7"/>
+<text x="380" y="689.5" class="uc-text">Crear Publicación</text>
+<ellipse cx="380" cy="835" rx="92" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="380" y="831.5" class="uc-text">Consultar</text>
+<text x="380" y="847.5" class="uc-text">Mis Ventas</text>
+<ellipse cx="380" cy="985" rx="88" ry="32" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="380" y="989.5" class="uc-text">Aceptar Orden</text>
+<ellipse cx="645" cy="985" rx="98" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="645" y="981.5" class="uc-text">Marcar Servicio</text>
+<text x="645" y="997.5" class="uc-text">Entregado</text>
+<ellipse cx="895" cy="835" rx="92" ry="33" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="895" y="839.5" class="uc-text">Cancelar Orden</text>
+<ellipse cx="1100" cy="585" rx="94" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="1100" y="581.5" class="uc-text">Registrar Fecha</text>
+<text x="1100" y="597.5" class="uc-text">y Notas</text>
+<ellipse cx="1400" cy="585" rx="110" ry="37" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="1400" y="581.5" class="uc-text">Contratar Publicación</text>
+<text x="1400" y="597.5" class="uc-text">(OFERTA)</text>
+<ellipse cx="1400" cy="835" rx="94" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="1400" y="831.5" class="uc-text">Consultar</text>
+<text x="1400" y="847.5" class="uc-text">Mis Compras</text>
+<ellipse cx="1085" cy="985" rx="102" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="1085" y="981.5" class="uc-text">Confirmar Recibido</text>
+<text x="1085" y="997.5" class="uc-text">Conforme</text>
+<ellipse cx="1410" cy="985" rx="94" ry="35" fill="#ECFDF5" stroke="#047857" stroke-width="1.7"/>
+<text x="1410" y="981.5" class="uc-text">Calificar y</text>
+<text x="1410" y="997.5" class="uc-text">Dejar Reseña</text>
+<circle cx="900" cy="40" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="900" y1="51" x2="900" y2="77" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="882" y1="61" x2="918" y2="61" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="900" y1="77" x2="885" y2="97" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="900" y1="77" x2="915" y2="97" stroke="#0F172A" stroke-width="1.9"/>
+<text x="900" y="114" class="actor-label">Usuario</text>
+<circle cx="138" cy="507" r="11" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.9"/>
+<line x1="138" y1="518" x2="138" y2="544" stroke="#1E40AF" stroke-width="1.9"/>
+<line x1="120" y1="528" x2="156" y2="528" stroke="#1E40AF" stroke-width="1.9"/>
+<line x1="138" y1="544" x2="123" y2="564" stroke="#1E40AF" stroke-width="1.9"/>
+<line x1="138" y1="544" x2="153" y2="564" stroke="#1E40AF" stroke-width="1.9"/>
+<text x="138" y="581" class="actor-label">Servicio de</text>
+<text x="138" y="596" class="actor-label">Almacenamiento CDN</text>
+<text x="138" y="612" class="actor-sub">(Cloudinary)</text>
+<circle cx="138" cy="762" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="138" y1="773" x2="138" y2="799" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="120" y1="783" x2="156" y2="783" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="138" y1="799" x2="123" y2="819" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="138" y1="799" x2="153" y2="819" stroke="#0F172A" stroke-width="1.9"/>
+<text x="138" y="836" class="actor-label">Vendedor /</text>
+<text x="138" y="851" class="actor-label">Proveedor</text>
+<circle cx="1675" cy="682" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="1675" y1="693" x2="1675" y2="719" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="1657" y1="703" x2="1693" y2="703" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="1675" y1="719" x2="1660" y2="739" stroke="#0F172A" stroke-width="1.9"/>
+<line x1="1675" y1="719" x2="1690" y2="739" stroke="#0F172A" stroke-width="1.9"/>
+<text x="1675" y="756" class="actor-label">Comprador /</text>
+<text x="1675" y="771" class="actor-label">Cliente</text>
+<text x="235" y="1088" class="legend" font-weight="700">Referencias UML:</text>
+<line x1="345" y1="1084" x2="390" y2="1084" stroke="#334155" stroke-width="1.5"/><text x="398" y="1088" class="legend">Asociación actor-caso de uso</text>
+<line x1="580" y1="1084" x2="625" y2="1084" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/><text x="633" y="1088" class="legend">&lt;&lt;include&gt;&gt; (obligatorio) / &lt;&lt;extend&gt;&gt; (opcional)</text>
+<line x1="935" y1="1084" x2="980" y2="1084" stroke="#0F172A" stroke-width="1.5" marker-end="url(#gen-arrow)"/><text x="988" y="1088" class="legend">Generalización de actor</text>
+</svg>
