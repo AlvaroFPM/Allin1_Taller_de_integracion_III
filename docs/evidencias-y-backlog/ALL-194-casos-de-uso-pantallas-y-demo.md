@@ -68,6 +68,12 @@ Con el fin de evitar impresiones falsas y cumplir con los criterios de evaluaci�
 4. **Muro Público de Preguntas y Respuestas (`bocetoPreguntasRespuestas.jpg`):**
    * *Estado:* **Diferido.**
    * *Justificación:* Se reemplazó por el contacto directo en `/mensajes` para proteger la privacidad de los usuarios y agilizar la comunicación bilateral.
+5. **Recuperación de Contraseña por Correo (`boceto_recuperar_contraseña.png`):**
+   * *Estado:* **Diferido.**
+   * *Justificación:* El microservicio IAM se enfocó en el registro, login y emisión de JWT para el MVP. La recuperación mediante servidor SMTP o enlaces temporales quedó planificada para una fase posterior.
+6. **Formulario de Preferencias de Usuario (`Boceto_FormularioPreferencias.png`):**
+   * *Estado:* **Diferido.**
+   * *Justificación:* Se sustituyó por la exploración directa reactiva en `/` y `/explorar`, permitiendo al usuario filtrar dinámicamente por categorías según su necesidad inmediata.
 
 ---
 
@@ -139,6 +145,14 @@ A continuación se describe la correspondencia entre los bocetos iniciales y la 
 │ boceto_chat.png                           │ /mensajes                                 │
 │ Mensajería no vinculada al flujo.         │ Chat enlazado directamente a órdenes, con │
 │                                           │ apertura automática desde botón contactar.│
+├───────────────────────────────────────────┼───────────────────────────────────────────┤
+│ boceto_recuperar_contraseña.png           │ (Diferido post-MVP)                       │
+│ Formulario de recuperación por email.     │ Autenticación consolidada en /login y     │
+│                                           │ /registro mediante tokens JWT seguros.    │
+├───────────────────────────────────────────┼───────────────────────────────────────────┤
+│ Boceto_FormularioPreferencias.png         │ /explorar y /catalogo/[id]                │
+│ Configuración de categorías de interés.   │ Reemplazado por exploración reactiva y    │
+│                                           │ filtrado directo por categorías en vivo.  │
 └───────────────────────────────────────────┴───────────────────────────────────────────┘
 ```
 
