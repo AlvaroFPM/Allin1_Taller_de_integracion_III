@@ -5,7 +5,7 @@
 **Entorno:** Docker Compose local; Media `:8083`, IAM publicado en `:8081` (contenedores: Media/IAM `:8083`/`:8080`).  
 **Responsable:** Gustavo. **Revisión coordinada:** Nicolás (relación con MER), pendiente de visto bueno explícito.
 
-La fuente editable es [flujo-imagen-perfil-media-iam.drawio](./flujo-imagen-perfil-media-iam.drawio) y la exportación legible es [flujo-imagen-perfil-media-iam.svg](./flujo-imagen-perfil-media-iam.svg). El antecedente visual de Sprint 0 está en [Diagrama de componentes.png](../Documentacion%20Sprint%200/Diagramas%20Allin1/Diagrama%20de%20componentes.png); este archivo no lo reemplaza, lo actualiza con el flujo efectivamente implementado.
+Los diagramas principales son [secuencia-imagen-perfil-media-iam.drawio](./secuencia-imagen-perfil-media-iam.drawio) / [SVG](./secuencia-imagen-perfil-media-iam.svg), que muestra el orden temporal, y [componentes-almacenamiento-media-iam.drawio](./componentes-almacenamiento-media-iam.drawio) / [SVG](./componentes-almacenamiento-media-iam.svg), que muestra responsabilidades y persistencia. El diagrama anterior se conserva en [flujo-imagen-perfil-media-iam.drawio](./flujo-imagen-perfil-media-iam.drawio) y [SVG](./flujo-imagen-perfil-media-iam.svg) como antecedente.
 
 ## Recorrido real
 
